@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Spaatz</title>
+</head>
+<body>
+<div class="wrapper">
+   <section>
+       <img class="relative" src="./img/bg-image.png" alt="">
+       <header class="absolute top-0 left-0 right-0 bg-transparent ">
+           <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+               <div class="flex items-center space-x-2">
+                   <img src="./img/logo/logo.svg" alt="Spaatz logo" class="w-auto">
+               </div>
+               <button id="menu-btn" class="md:hidden flex flex-col justify-center items-center w-8 h-8 space-y-1 focus:outline-none">
+                   <span class="block w-6 h-0.5 bg-gray-800 transition-all"></span>
+                   <span class="block w-6 h-0.5 bg-gray-800 transition-all"></span>
+                   <span class="block w-6 h-0.5 bg-gray-800 transition-all"></span>
+               </button>
+
+               <nav id="menu" class="hidden md:flex items-center space-x-14 gap-2">
+                   <a href="#" class="text-gray-600 hover:text-blue-600 font-medium transition">Web App</a>
+                   <a href="#" class="text-gray-600 hover:text-blue-600 font-medium transition">Mobile App</a>
+                   <a href="#" class="text-gray-600 hover:text-blue-600 font-medium transition">Pricing</a>
+                   <a href="#" class="text-gray-600 hover:text-blue-600 font-medium transition">Blog</a>
+                   <a href="#" class="text-gray-600 hover:text-blue-600 font-medium transition">Utility Pages</a>
+               </nav>
+
+               <button class="hidden md:inline-block bg-[#1B2534] text-white font-medium px-8 py-4 rounded-2xl shadow-lg transition-all duration-300 hover:bg-gray-700 hover:shadow-lg hover:scale-105">
+                   Request A Demo
+               </button>
+           </div>
+
+           <div id="mobile-menu" class="hidden md:hidden bg-white shadow-md border-t border-gray-100">
+               <nav class="flex flex-col px-4 py-3 space-y-3">
+                   <a href="#" class="text-gray-700 hover:text-blue-600 font-medium transition">Web App</a>
+                   <a href="#" class="text-gray-700 hover:text-blue-600 font-medium transition">Mobile App</a>
+                   <a href="#" class="text-gray-700 hover:text-blue-600 font-medium transition">Pricing</a>
+                   <a href="#" class="text-gray-700 hover:text-blue-600 font-medium transition">Blog</a>
+                   <a href="#" class="text-gray-700 hover:text-blue-600 font-medium transition">Utility Pages</a>
+               </nav>
+               <button class="bg-[#1B2534] text-white text-center py-2 rounded-lg font-medium shadow-lg transition-all duration-300 hover:bg-gray-700 hover:shadow-lg hover:scale-105">
+                   Request A Demo
+               </button>
+           </div>
+       </header>
+
+       <section class="absolute top-0 left-0 right-0 bg-transparent py-20 mt-50  overflow-hidden">
+           <div class="container mx-auto px-4 text-center">
+               <h1 class="text-4xl md:text-5xl lg:text-7xl font-bold mb-6 leading-tight">
+                   All Your Business Analytics In <br />
+                   A Single<span class="text-blue-500 ml-4">Dashboard</span>
+               </h1>
+               <button class="bg-white flex m-auto text-[#1B2534] px-8 py-3 rounded-2xl font-medium shadow-lg transition-all duration-300 hover:bg-blue-300 hover:shadow-lg hover:scale-105 hover:text-white hover:svg-white">
+                   Get Started <img src="./img/icons/arrow.svg" alt="arrow" class="ml-4">
+               </button>
+
+               <div class="relative mx-auto max-w-7xl mt-38">
+                   <img src="./img/Dashboard.png" alt="Dashboard Preview" class="rounded-xl" />
+               </div>
+           </div>
+       </section>
+   </section>
+    <section class="py-16 mt-100 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <div class="lg:w-1/2">
+                    <h2 class="text-3xl md:text-4xl lg:text-6xl font-bold mb-6">
+                        Perfect Approach Towards <span class="text-blue-500">Software</span>
+                    </h2>
+                    <p class="text-[20px] mb-8 max-w-150 text-gray-600">
+                        It's A Social Collaboration Mail Software Platform That Employees Really Love To Use, With Rich Personalized Interface Helps To Promote Your Product And Connect With Good Buyer.
+                    </p>
+
+                    <div class="space-y-6">
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-pink-100 p-3 rounded-3xl w-24 h-24">
+                                <img src="./img/icons/diamond.svg" alt="Diamond Icon" class="m-auto w-18 h-18 py-3">
+                            </div>
+                            <div>
+                                <h3 class="font-normal text-3xl">Increase Workflow</h3>
+                                <p class="text-[#606060] text-[20px]">Abilities taken within a multiple platforms</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-green-100 p-3 rounded-3xl w-24 h-24">
+                                <img src="./img/icons/lock.svg" alt="Diamond Icon" class="m-auto w-18 h-18 py-3">
+                            </div>
+                            <div>
+                                <h3 class="font-normal text-3xl">Secured Structure</h3>
+                                <p class="text-[#606060] text-[20px]">Purpose oriented structures protect thedata</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:w-1/2">
+                    <img src="./img/Team-Collaboration.png" alt="Team Collaboration" class="w-2xl h-140" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col justify-between tra\ lg:flex-row items-center gap-12 mb-12">
+                <div class="lg:w-1/2">
+                    <h2 class="text-3xl md:text-4xl lg:text-6xl font-bold mb-6 max-w-140">
+                        Capture & Convert Excellent Leads <span class="text-blue-500">More Easily.</span>
+                    </h2>
+                    <p class="mb-6 text-[20px] text-gray-600 max-w-155">
+                        You Can Control The Inbox Like Turn Off Notifications, Choose When You Check In, Don't Default To Email, Compose Mail And Reply The Mail You Want.
+                    </p>
+                </div>
+
+                <div class="lg:w-1/2">
+                    <img src="./img/Work-From-Anywhere.png" alt="Work From Anywhere" class=" relative rounded-lg w-full" />
+                    <img src="./img/Frame.png" alt="Frame" class="absolute top-600 w-75 h-60 object-cover" />
+                </div>
+            </div>
+
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 transition-all duration-700">
+                <div class="bg-white p-6 rounded-3xl shadow-md max-w-100 transform transition-all duration-500 hover:-translate-y-2 hover:scale-105 hover:shadow-2xl hover:shadow-blue-100">
+                    <h3 class="font-bold text-4xl mb-4 max-w-[180px]">Important Tools</h3>
+                    <div class="flex space-x-4 justify-between">
+                        <img src="./img/icons/ps.svg" alt="PS Icon" class="w-15 h-15 transition-all duration-500 hover:scale-110 hover:-rotate-2"/>
+                        <img src="./img/icons/figma.svg" alt="Figma Icon" class="w-18 h-15 transition-all duration-500 hover:scale-110 hover:-rotate-2"/>
+                        <img src="./img/icons/xd.svg" alt="XD Icon" class="w-15 h-15 transition-all duration-500 hover:scale-110 hover:-rotate-2"/>
+                    </div>
+                </div>
+
+                <div class="bg-white flex justify-between p-6 rounded-3xl shadow-md col-span-2 transform transition-all duration-500 hover:-translate-y-2 hover:scale-[1.03] hover:shadow-2xl hover:shadow-blue-200">
+                    <h3 class="font-bold text-4xl max-w-[142px] mb-4">Support for Responsive device</h3>
+                    <img src="./img/Responsive-Design.png" alt="Responsive Design" class="rounded w-90 h-45" />
+                </div>
+                <div class="bg-white p-6 rounded-3xl shadow-md text-center transform transition-all duration-500 hover:-translate-y-2 hover:scale-105 hover:shadow-2xl hover:shadow-orange-200">
+                    <img src="./img/Growth-Chart.png" alt="Growth Chart" class="mx-auto h-45" />
+                </div>
+
+                <div class="bg-gray-800 flex justify-between text-white rounded-4xl col-span-2 overflow-hidden transform transition-all duration-500 hover:-translate-y-2 hover:scale-[1.03] hover:shadow-2xl hover:shadow-blue-400">
+                    <div class="flex items-center max-w-[450px]">
+                        <img src="./img/Chart.png" alt="Chart" class="rounded transform transition-all duration-500 hover:scale-110" />
+                    </div>
+                    <div class="flex flex-col py-10 pr-10 text-right">
+                        <h3 class="font-medium text-3xl max-w-[142px] mb-5 ml-auto">Watch And Learn</h3>
+                        <button class="bg-blue-400 flex items-center gap-3 text-white px-10 py-4 rounded-4xl font-medium cursor-pointer transition-all duration-300 hover:bg-blue-500 hover:shadow-lg hover:scale-105">
+                            Explore App
+                            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="20" viewBox="0 0 30 20" fill="none">
+                                <path d="M27.2052 10H1M16.0769 1L29 10L16.0769 19V1Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-3xl shadow-md col-span-2 transform transition-all duration-500 hover:-translate-y-2 hover:scale-[1.04] hover:shadow-2xl hover:shadow-purple-300">
+                    <h3 class="font-bold text-4xl mb-4 max-w-[400px]">Image, Video, Audio Gif, support</h3>
+                    <div class="flex space-x-15 mt-4">
+                        <div class="p-3 rounded transition-all duration-500 hover:scale-110 hover:rotate-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="60" height="58" viewBox="0 0 46 44" fill="none">
+                                <g clip-path="url(#clip0_618_106)">
+                                    <path d="M0 9.99999C0 4.47715 4.47715 0 10 0H35.2696C40.7924 0 45.2696 4.47715 45.2696 10V33.2512C45.2696 38.774 40.7924 43.2512 35.2696 43.2512H10C4.47716 43.2512 0 38.774 0 33.2512V9.99999Z" fill="#FFD772"/>
+                                    <path d="M30 14H15C13.3431 14 12 15.3431 12 17V26C12 27.6569 13.3431 29 15 29H30C31.6569 29 33 27.6569 33 26V17C33 15.3431 31.6569 14 30 14Z" fill="#C59419"/>
+                                    <path d="M19.9197 22.1884L17.3291 25.3684C16.7969 26.0217 17.2617 27 18.1044 27H29.9999C30.5522 27 30.9999 26.5523 30.9999 26V25.2857V23.3854C30.9999 23.1373 30.9077 22.8982 30.7413 22.7143L28.1654 19.8685C27.7527 19.4126 27.0303 19.4336 26.6448 19.9127L23.9756 23.2302C23.5902 23.7092 22.8678 23.7302 22.4551 23.2744L21.4364 22.1489C21.0254 21.6948 20.3065 21.7136 19.9197 22.1884Z" fill="#FFD772"/>
+                                    <path d="M18 20C19.1046 20 20 19.1046 20 18C20 16.8954 19.1046 16 18 16C16.8954 16 16 16.8954 16 18C16 19.1046 16.8954 20 18 20Z" fill="#FFD772"/>
+                                </g>
+                                <defs>
+                                    <clipPath id="clip0_618_106">
+                                        <rect width="46" height="44" fill="white"/>
+                                    </clipPath>
+                                </defs>
+                            </svg>
+                        </div>
+                        <div class="p-3 rounded transition-all duration-500 hover:scale-110 hover:-rotate-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="60" height="58" viewBox="0 0 47 44" fill="none">
+                                <g clip-path="url(#clip0_618_118)">
+                                    <path d="M0.806641 9.99999C0.806641 4.47715 5.28379 0 10.8066 0H36.0762C41.5991 0 46.0762 4.47715 46.0762 10V33.2512C46.0762 38.774 41.5991 43.2512 36.0762 43.2512H10.8066C5.2838 43.2512 0.806641 38.774 0.806641 33.2512V9.99999Z" fill="#F68DFF"/>
+                                    <path d="M26.7974 10.0186C26.9489 10.0479 27.0915 10.1114 27.2139 10.204C27.3367 10.2956 27.4361 10.4141 27.5043 10.5499C27.5725 10.6858 27.6075 10.8353 27.6067 10.9868V14.2837L19.4261 16.2529L19.418 16.2552C19.1323 16.3258 18.9479 16.5504 18.9479 16.8271V24.8716C18.9456 25.2506 18.8225 25.6194 18.5959 25.9262C18.3693 26.2331 18.0505 26.4626 17.6843 26.5826L16.8401 26.8839L16.8254 26.8888C16.6043 26.9621 16.3726 26.9996 16.1392 27C15.6932 26.9993 15.2589 26.8604 14.898 26.6031C14.6178 26.4064 14.39 26.1464 14.2337 25.845C14.0774 25.5436 13.9973 25.2098 14.0001 24.8716C14.0001 24.0402 14.4979 23.3393 15.2668 23.087L17.2769 22.404L17.2815 22.4021C17.5424 22.3159 17.711 22.0951 17.711 21.8393V13.2635C17.7083 12.9918 17.7976 12.7269 17.965 12.5105C18.1324 12.294 18.3682 12.1383 18.6356 12.0679L26.3403 10.0347C26.4893 9.99473 26.6458 9.9892 26.7974 10.0186Z" fill="#C038CC"/>
+                                    <path d="M32.2505 16.0186C32.4021 16.0479 32.5447 16.1114 32.667 16.204C32.7898 16.2956 32.8893 16.4141 32.9574 16.5499C33.0256 16.6858 33.0606 16.8353 33.0598 16.9868V20.2837L24.8792 22.2529L24.8711 22.2552C24.5854 22.3258 24.401 22.5504 24.401 22.8271V30.8716C24.3987 31.2506 24.2756 31.6194 24.049 31.9262C23.8224 32.2331 23.5036 32.4626 23.1374 32.5826L22.2932 32.8839L22.2785 32.8888C22.0574 32.9621 21.8257 32.9996 21.5924 33C21.1464 32.9993 20.712 32.8604 20.3512 32.6031C20.0709 32.4064 19.8431 32.1464 19.6868 31.845C19.5305 31.5436 19.4504 31.2098 19.4532 30.8716C19.4532 30.0402 19.9511 29.3393 20.7199 29.087L22.73 28.404L22.7346 28.4021C22.9955 28.3159 23.1641 28.0951 23.1641 27.8393V19.2635C23.1614 18.9918 23.2507 18.7269 23.4181 18.5105C23.5855 18.294 23.8214 18.1383 24.0887 18.0679L31.7934 16.0347C31.9425 15.9947 32.0989 15.9892 32.2505 16.0186Z" fill="#C038CC"/>
+                                </g>
+                                <defs>
+                                    <clipPath id="clip0_618_118">
+                                        <rect width="47" height="44" fill="white"/>
+                                    </clipPath>
+                                </defs>
+                            </svg>
+                        </div>
+                        <div class="p-3 rounded transition-all duration-500 hover:scale-110 hover:rotate-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="60" height="58" viewBox="0 0 46 44" fill="none">
+                                <g clip-path="url(#clip0_618_111)">
+                                    <path d="M0.279785 9.99999C0.279785 4.47715 4.75694 0 10.2798 0H35.5494C41.0722 0 45.5494 4.47715 45.5494 10V33.2512C45.5494 38.774 41.0722 43.2512 35.5494 43.2512H10.2798C4.75695 43.2512 0.279785 38.774 0.279785 33.2512V9.99999Z" fill="#88A2FF"/>
+                                    <path d="M25 14H12C10.8954 14 10 14.8954 10 16V26C10 27.1046 10.8954 28 12 28H25C26.1046 28 27 27.1046 27 26V16C27 14.8954 26.1046 14 25 14Z" fill="#365BDD"/>
+                                    <path d="M28.9981 22.2857C28.4895 21.8853 28.4895 21.1147 28.9981 20.7143L34.6316 16.2791C35.2876 15.7627 36.2502 16.2299 36.2502 17.0648V25.9352C36.2502 26.7701 35.2876 27.2373 34.6316 26.7209L28.9981 22.2857Z" fill="#365BDD"/>
+                                </g>
+                                <defs>
+                                    <clipPath id="clip0_618_111">
+                                        <rect width="46" height="44" fill="white"/>
+                                    </clipPath>
+                                </defs>
+                            </svg>
+                        </div>
+                        <div class="p-3 rounded transition-all duration-500 hover:scale-110 hover:-rotate-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="60" height="58" viewBox="0 0 46 44" fill="none">
+                                <g clip-path="url(#clip0_618_115)">
+                                    <path d="M0.333496 9.99999C0.333496 4.47715 4.81065 0 10.3335 0H35.603C41.1259 0 45.603 4.47715 45.603 10V33.2512C45.603 38.774 41.1259 43.2512 35.603 43.2512H10.3335C4.81065 43.2512 0.333496 38.774 0.333496 33.2512V9.99999Z" fill="#AEEA7F"/>
+                                    <path d="M15.8516 21.3877H19.8165V26.5693C19.1739 26.779 18.5678 26.9248 17.9981 27.0068C17.433 27.0934 16.8542 27.1367 16.2618 27.1367C14.7533 27.1367 13.6003 26.6947 12.8028 25.8105C12.0098 24.9219 11.6133 23.6481 11.6133 21.9893C11.6133 20.376 12.0736 19.1182 12.9942 18.2158C13.9193 17.3135 15.1999 16.8623 16.836 16.8623C17.8614 16.8623 18.8503 17.0674 19.8028 17.4775L19.0987 19.1729C18.3695 18.8083 17.6107 18.626 16.8223 18.626C15.9063 18.626 15.1726 18.9336 14.6211 19.5488C14.0697 20.1641 13.794 20.9912 13.794 22.0303C13.794 23.1149 14.015 23.9443 14.4571 24.5186C14.9037 25.0882 15.5508 25.373 16.3985 25.373C16.8405 25.373 17.2894 25.3275 17.7452 25.2363V23.1514H15.8516V21.3877ZM22.2022 27V17.0059H24.3213V27H22.2022ZM28.9219 27H26.837V17.0059H32.5655V18.7422H28.9219V21.3193H32.3125V23.0488H28.9219V27Z" fill="#577E39"/>
+                                </g>
+                                <defs>
+                                    <clipPath id="clip0_618_115">
+                                        <rect width="46" height="44" fill="white"/>
+                                    </clipPath>
+                                </defs>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="bg-white py-20 px-6 md:px-16">
+        <div class="text-center mb-18">
+            <h2 class="text-3xl md:text-4xl lg:text-6xl font-bold text-gray-900">
+                Software That Drives Employee <br />
+                <span class="text-[#29A0F5]">Engagement & Productivity</span>
+            </h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2  items-center">
+            <div class="space-y-5 max-w-[460px] gap-6 mx-auto md:mx-0">
+                <!-- Активный блок -->
+                <div class="bg-[#1B2534] py-[40px] px-[45px] rounded-3xl shadow-lg transform transition-all duration-500 hover:-translate-y-2 hover:scale-[1.03] hover:shadow-2xl">
+                    <h3 class="text-4xl font-semibold text-white mb-3">Flexible & Powerful</h3>
+                    <p class="text-white text-[20px] max-w-[400px]">
+                        Branding is the process of developing a company's brand, including name.
+                    </p>
+                </div>
+
+                <div class="group bg-white py-[40px] px-[45px] rounded-3xl shadow-sm transition-all duration-500 hover:bg-[#1B2534] hover:-translate-y-2 hover:scale-[1.03] hover:shadow-2xl cursor-pointer">
+                    <h3 class="text-4xl font-semibold text-[#ABABAB] mb-3 group-hover:text-white transition-colors duration-500">Simplified Workflow</h3>
+                    <p class="text-[#ABABAB] text-[20px] max-w-[400px] group-hover:text-white transition-colors duration-500">
+                        Standard model of data storage in which the digital data and zip files are stored.
+                    </p>
+                </div>
+
+                <div class="group bg-white py-[40px] px-[45px] rounded-3xl shadow-sm transition-all duration-500 hover:bg-[#1B2534] hover:-translate-y-2 hover:scale-[1.03] hover:shadow-2xl cursor-pointer">
+                    <h3 class="text-4xl font-semibold text-[#ABABAB] mb-3 group-hover:text-white transition-colors duration-500">Branded Scheduling</h3>
+                    <p class="text-[#ABABAB] text-[20px] max-w-[400px] group-hover:text-white transition-colors duration-500">
+                        Workflow management system designed to compose and execute a series.
+                    </p>
+                </div>
+
+                <div class="group bg-white py-[40px] px-[45px] rounded-3xl shadow-sm transition-all duration-500 hover:bg-[#1B2534] hover:-translate-y-2 hover:scale-[1.03] hover:shadow-2xl cursor-pointer">
+                    <h3 class="text-4xl font-semibold text-[#ABABAB] mb-3 group-hover:text-white transition-colors duration-500">Reporting Analytics</h3>
+                    <p class="text-[#ABABAB] text-[20px] max-w-[400px] group-hover:text-white transition-colors duration-500">
+                        Activity related to selling or the amount of services sold in a given time period.
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="flex justify-center items-center max-w-[800px] md:mb-5">
+                <img src="./img/Chart-overlay.png" alt="Chart overlay" class="rounded-xl shadow-lg w-full"/>
+            </div>
+        </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section class="bg-gray-900 text-white py-20 px-6 md:px-16 mt-10">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+            <!-- Левая часть -->
+            <div>
+                <h3 class="text-6xl font-bold mb-6 flex items-center gap-6">
+                    Featured Feedback
+                    <svg xmlns="http://www.w3.org/2000/svg" width="44" height="40" viewBox="0 0 44 40" fill="none">
+                        <g clip-path="url(#clip0_618_160)">
+                            <path d="M17.3029 3.45027C18.9016 -0.931336 25.0984 -0.931339 26.6971 3.45026L28.659 8.82726C29.379 10.8005 31.2555 12.1134 33.3561 12.1134H38.3547C43.3373 12.1134 45.2542 18.6047 41.0708 21.3114L38.0622 23.2579C36.1037 24.5251 35.2816 26.9783 36.0812 29.1697L37.4582 32.9436C39.1024 37.4501 34.0725 41.4612 30.0449 38.8554L24.7161 35.4076C23.0633 34.3382 20.9367 34.3382 19.2839 35.4076L13.9551 38.8554C9.9275 41.4612 4.8976 37.4501 6.54183 32.9436L7.91879 29.1697C8.71836 26.9783 7.89633 24.5251 5.93778 23.2579L2.9292 21.3114C-1.25417 18.6047 0.662667 12.1134 5.6453 12.1134H10.6439C12.7445 12.1134 14.621 10.8005 15.341 8.82726L17.3029 3.45027Z" fill="#FFC226"/>
+                        </g>
+                        <defs>
+                            <clipPath id="clip0_618_160">
+                                <rect width="44" height="40" fill="white"/>
+                            </clipPath>
+                        </defs>
+                    </svg>
+                </h3>
+
+                <p class="text-[#ABABAB] text-[34px] mb-22 leading-relaxed max-w-[650px]">
+                    "helps us to build processes and automation into my business like a programmer without having to learn to code. My team is now using process to be <span class="text-white">more productive</span> without even knowing it"
+                </p>
+
+                <div>
+                    <p class="font-semibold text-[34px]">Utility Tech</p>
+                    <p class="text-[18px] text-gray-400">(4.5 / 5 Rating)</p>
+
+                    <div class="flex mt-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="253" height="51" viewBox="0 0 253 51" fill="none">
+                            <path d="M22.647 8.78096C23.5451 6.01703 27.4553 6.01703 28.3534 8.78096L30.5518 15.5469C30.9534 16.783 32.1053 17.6199 33.4049 17.6199H40.5191C43.4253 17.6199 44.6336 21.3387 42.2824 23.0469L36.527 27.2285C35.4755 27.9924 35.0355 29.3465 35.4372 30.5826L37.6356 37.3486C38.5336 40.1125 35.3702 42.4109 33.019 40.7027L27.2636 36.5211C26.2121 35.7572 24.7883 35.7572 23.7368 36.5211L17.9814 40.7027C15.6302 42.4109 12.4668 40.1125 13.3648 37.3486L15.5632 30.5826C15.9649 29.3465 15.5249 27.9924 14.4734 27.2285L8.71798 23.0469C6.36684 21.3387 7.57517 17.6199 10.4813 17.6199H17.5955C18.8951 17.6199 20.047 16.783 20.4486 15.5469L22.647 8.78096Z" fill="#FFC226"/>
+                            <path d="M123.647 8.78096C124.545 6.01703 128.455 6.01703 129.353 8.78096L131.552 15.5469C131.953 16.783 133.105 17.6199 134.405 17.6199H141.519C144.425 17.6199 145.633 21.3387 143.282 23.0469L137.527 27.2285C136.475 27.9924 136.035 29.3465 136.437 30.5826L138.635 37.3486C139.533 40.1125 136.37 42.4109 134.019 40.7027L128.263 36.5211C127.212 35.7572 125.788 35.7572 124.737 36.5211L118.981 40.7027C116.63 42.4109 113.467 40.1125 114.365 37.3486L116.563 30.5826C116.965 29.3465 116.525 27.9924 115.473 27.2285L109.718 23.0469C107.367 21.3387 108.575 17.6199 111.481 17.6199H118.595C119.895 17.6199 121.047 16.783 121.448 15.5469L123.647 8.78096Z" fill="#FFC226"/>
+                            <path d="M225.122 8.93547C225.871 6.63219 229.129 6.63219 229.878 8.93547L232.076 15.7014C232.545 17.1435 233.888 18.1199 235.405 18.1199H242.519C244.941 18.1199 245.948 21.2189 243.988 22.6424L238.233 26.824C237.006 27.7153 236.493 29.295 236.961 30.7371L239.16 37.5031C239.908 39.8064 237.272 41.7217 235.313 40.2982L229.557 36.1166C228.331 35.2253 226.669 35.2253 225.443 36.1166L219.687 40.2982C217.728 41.7217 215.092 39.8064 215.84 37.5031L218.039 30.7371C218.507 29.295 217.994 27.7153 216.767 26.824L211.012 22.6424C209.052 21.2189 210.059 18.1199 212.481 18.1199H219.595C221.112 18.1199 222.455 17.1435 222.924 15.7014L225.122 8.93547Z" stroke="#FFC226"/>
+                            <path d="M73.1416 8.97323C74.0291 6.18731 77.9711 6.18731 78.8586 8.97323L80.9474 15.5304C81.3438 16.7749 82.4998 17.6199 83.8058 17.6199H90.6897C93.5815 17.6199 94.7992 21.3084 92.4759 23.0302L86.8052 27.2326C85.7745 27.9964 85.3435 29.3311 85.7329 30.5534L87.8747 37.277C88.7585 40.0514 85.5694 42.3315 83.23 40.5978L77.7863 36.5636C76.7253 35.7774 75.2749 35.7774 74.2139 36.5636L68.7702 40.5978C66.4308 42.3315 63.2417 40.0514 64.1255 37.277L66.2673 30.5534C66.6567 29.3311 66.2257 27.9964 65.195 27.2326L59.5243 23.0302C57.201 21.3084 58.4187 17.6199 61.3105 17.6199H68.1944C69.5004 17.6199 70.6564 16.7749 71.0528 15.5304L73.1416 8.97323Z" fill="#FFC226"/>
+                            <path d="M174.142 8.97323C175.029 6.18731 178.971 6.18731 179.858 8.97323L181.947 15.5304C182.344 16.7749 183.5 17.6199 184.806 17.6199H191.69C194.581 17.6199 195.799 21.3084 193.476 23.0302L187.805 27.2326C186.774 27.9964 186.343 29.3311 186.733 30.5534L188.875 37.277C189.758 40.0514 186.569 42.3315 184.23 40.5978L178.786 36.5636C177.725 35.7774 176.275 35.7774 175.214 36.5636L169.77 40.5978C167.431 42.3315 164.242 40.0514 165.125 37.277L167.267 30.5534C167.657 29.3311 167.226 27.9964 166.195 27.2326L160.524 23.0302C158.201 21.3084 159.419 17.6199 162.31 17.6199H169.194C170.5 17.6199 171.656 16.7749 172.053 15.5304L174.142 8.97323Z" fill="#FFC226"/>
+                            <mask id="mask0_618_171" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="209" y="6" width="37" height="36">
+                                <path d="M224.647 8.78096C225.545 6.01703 229.455 6.01703 230.353 8.78096L232.552 15.5469C232.953 16.783 234.105 17.6199 235.405 17.6199H242.519C245.425 17.6199 246.633 21.3387 244.282 23.0469L238.527 27.2285C237.475 27.9924 237.035 29.3465 237.437 30.5826L239.635 37.3486C240.533 40.1125 237.37 42.4109 235.019 40.7027L229.263 36.5211C228.212 35.7572 226.788 35.7572 225.737 36.5211L219.981 40.7027C217.63 42.4109 214.467 40.1125 215.365 37.3486L217.563 30.5826C217.965 29.3465 217.525 27.9924 216.473 27.2285L210.718 23.0469C208.367 21.3387 209.575 17.6199 212.481 17.6199H219.595C220.895 17.6199 222.047 16.783 222.448 15.5469L224.647 8.78096Z" fill="#FFC226"/>
+                            </mask>
+                            <g mask="url(#mask0_618_171)">
+                                <path d="M227 1H207V47H227V1Z" fill="#FFC226"/>
+                            </g>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Правая часть -->
+            <div class="flex justify-center md:justify-end">
+                <img src="./img/user-feedback.png" alt="Feedback Person" class="rounded-2xl shadow-lg w-72 md:w-80 lg:w-[530px]" />
+            </div>
+        </div>
+    </section>
+
+    <!-- 🌍 Loved By Teams Section -->
+    <section class="py-20 bg-white text-center">
+        <h2 class="text-3xl md:text-2xl font-semibold text-gray-800 mb-12">
+            Loved By Teams Around The World
+        </h2>
+
+        <div class="flex justify-center items-center gap-12 md:gap-16">
+            <img src="./img/logo/brand.svg" alt="Brand 1" class="h-10 hover:opacity-100 transition-opacity duration-300" />
+            <img src="./img/logo/brand2.svg" alt="Brand 2" class="h-[100px] w-[100px] hover:opacity-100 transition-opacity duration-300" />
+            <img src="./img/logo/brand3.svg" alt="Brand 3" class="h-10 hover:opacity-100 transition-opacity duration-300" />
+            <img src="./img/logo/brand4.svg" alt="Brand 4" class="h-10 hover:opacity-100 transition-opacity duration-300" />
+            <img src="./img/logo/brand5.svg" alt="Brand 4" class="h-10 hover:opacity-100 transition-opacity duration-300" />
+            <img src="./img/logo/brand6.svg" alt="Brand 4" class="h-10 hover:opacity-100 transition-opacity duration-300" />
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 text-left">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <div class="bg-white overflow-hidden hover:-translate-y-1 hover:shadow-xl hover:rounded-2xl transition-all duration-300 flex flex-col h-full">
+                    <img src="./img/blog1.png" alt="Blog 1" class="w-full h-[330px] object-cover rounded-2xl">
+
+                    <div class="flex py-4 flex-col items-start text-left ">
+                        <h3 class="text-[34px] font-bold mb-3 text-left">Young startups with Spaatz In Full Throttle</h3>
+                        <p class="text-[#606060] text-[20px] mb-6">
+                            Capitalize on low-hanging fruit to identify a ballpark value added activity to beta test override the digital divide with DevOps.
+                        </p>
+
+                        <div class="flex items-start gap-3 mt-auto">
+                            <img src="./img/author1.png" alt="Antony Wills" class="w-16 h-16 rounded-full">
+                            <div class="text-left">
+                                <p class="font-semibold text-[20px] text-[#1B2534]  ">Antony Wills</p>
+                                <p class="text-[18px] text-[#606060]">December 22, 2021 • Entertainment</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white overflow-hidden hover:-translate-y-1 hover:shadow-xl hover:rounded-2xl transition-all duration-300 flex flex-col h-full">
+                    <img src="./img/blog2.png" alt="Blog 2" class="w-full h-[330px] object-cover rounded-2xl">
+
+                    <div class="py-4 flex flex-col flex-grow">
+                        <h3 class="text-[34px] font-bold mb-3">How To Choose A Tech Stack For Your Startup</h3>
+                        <p class="text-[#606060] text-[20px] mb-6">
+                            Strategies on low-hanging fruit to identify a ballpark value added activity to beta test override the digital divide with DevOps.
+                        </p>
+
+                        <div class="flex items-center gap-3 ">
+                            <img src="./img/author2.png" alt="Natalia Tena" class="w-16 h-16 rounded-full">
+                            <div class="text-left">
+                                <p class="font-semibold text-[20px] text-[#1B2534]">Natalia Tena</p>
+                                <p class="text-[18px] text-[#606060]">December 22, 2021 • Lifestyle</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white overflow-hidden hover:-translate-y-1 hover:rounded-2xl hover:shadow-xl transition-all duration-300 flex flex-col h-full">
+                    <img src="./img/blog3.png" alt="Blog 3" class="w-full h-[330px] object-cover rounded-2xl">
+
+                    <div class="py-4 flex flex-col flex-grow">
+                        <h3 class="text-[34px] font-bold mb-3">More Powerful, Polished Spaatz For Android</h3>
+                        <p class="text-[#606060] text-[20px] mb-6">
+                            Collaborative on low-hanging fruit to identify a ballpark value added activity to beta test override the digital form of the divide.
+                        </p>
+
+                        <div class="flex items-center gap-3 mt-auto">
+                            <img src="./img/author3.png" alt="John Methow" class="w-16 h-16 rounded-full">
+                            <div class="text-left">
+                                <p class="font-semibold text-[20px] text-[#1B2534]">John Methow</p>
+                                <p class="text-[18px] text-[#606060]">December 24, 2021 • Productivity</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex justify-center mt-12">
+                <button class="bg-blue-500 hover:bg-blue-600 text-white font-medium py-4 px-9 rounded-3xl transition-all duration-300 hover:shadow-lg hover:scale-105 flex items-center gap-2 text-[20px]">
+                    More Blogs
+                    <svg xmlns="http://www.w3.org/2000/svg" width="26" height="18" viewBox="0 0 30 20" fill="none">
+                        <path d="M27.2052 10H1M16.0769 1L29 10L16.0769 19V1Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-gradient-to-r from-green-200 via-blue-200 to-blue-300">
+        <div class="container mx-auto px-6 text-left">
+            <div class="flex justify-between py-20">
+                <h1 class="text-[60px] font-bold max-w-[500px] text-gray-900">
+                    Unleash Your Growth Potential
+                </h1>
+                <button class="bg-gray-900 text-white font-medium text-[18px] h-[70px] px-6 mt-auto rounded-full flex items-center justify-center gap-3 hover:bg-gray-800 transition-all duration-300 hover:shadow-lg hover:scale-105">
+                    Request Demo
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="16" viewBox="0 0 30 20" fill="none">
+                        <path d="M27.2052 10H1M16.0769 1L29 10L16.0769 19V1Z" stroke="#29A0F5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="flex justify-center">
+                <img src="./img/Dashbord2.png" alt="Dashboard preview" class="max-w-[1280px] w-full">
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-[#1B2534] text-gray-400 py-16">
+        <div class="container mx-auto px-6 flex justify-between gap-10 items-start">
+            <div>
+                <div class="flex items-center space-x-3 mb-6">
+                    <img src="./img/logo/logo2.svg" alt="Spaatz" class="h-16">
+                </div>
+                <p class="text-gray-400 mb-26 max-w-xs">
+                    Spaatz is a professional yet creative dashboard for organize your business.
+                </p>
+                <div class="flex space-x-10">
+                    <a href="#" class="hover:text-white">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="10" height="19" viewBox="0 0 10 19" fill="none">
+                        <g clip-path="url(#clip0_618_334)">
+                            <path d="M9.18359 10.375L9.67578 7.14062H6.54688V5.03125C6.54688 4.11719 6.96875 3.27344 8.375 3.27344H9.81641V0.496094C9.81641 0.496094 8.51562 0.25 7.28516 0.25C4.71875 0.25 3.03125 1.83203 3.03125 4.64453V7.14062H0.148438V10.375H3.03125V18.25H6.54688V10.375H9.18359Z" fill="white"/>
+                        </g>
+                        <defs>
+                            <clipPath id="clip0_618_334">
+                                <rect width="10" height="19" fill="white"/>
+                            </clipPath>
+                        </defs>
+                    </svg></a>
+                    <a href="#" class="hover:text-white">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="16" viewBox="0 0 18 16" fill="none">
+                            <g clip-path="url(#clip0_618_340)">
+                                <path d="M16.1367 4.59375C16.8398 4.06641 17.4727 3.43359 17.9648 2.69531C17.332 2.97656 16.5938 3.1875 15.8555 3.25781C16.6289 2.80078 17.1914 2.09766 17.4727 1.21875C16.7695 1.64062 15.9609 1.95703 15.1523 2.13281C14.4492 1.39453 13.5 0.972656 12.4453 0.972656C10.4062 0.972656 8.75391 2.625 8.75391 4.66406C8.75391 4.94531 8.78906 5.22656 8.85938 5.50781C5.80078 5.33203 3.05859 3.85547 1.23047 1.64062C0.914062 2.16797 0.738281 2.80078 0.738281 3.50391C0.738281 4.76953 1.37109 5.89453 2.39062 6.5625C1.79297 6.52734 1.19531 6.38672 0.703125 6.10547V6.14062C0.703125 7.93359 1.96875 9.41016 3.65625 9.76172C3.375 9.83203 3.02344 9.90234 2.70703 9.90234C2.46094 9.90234 2.25 9.86719 2.00391 9.83203C2.46094 11.3086 3.83203 12.3633 5.44922 12.3984C4.18359 13.3828 2.60156 13.9805 0.878906 13.9805C0.5625 13.9805 0.28125 13.9453 0 13.9102C1.61719 14.9648 3.55078 15.5625 5.66016 15.5625C12.4453 15.5625 16.1367 9.97266 16.1367 5.08594C16.1367 4.91016 16.1367 4.76953 16.1367 4.59375Z" fill="white"/>
+                            </g>
+                            <defs>
+                                <clipPath id="clip0_618_340">
+                                    <rect width="18" height="16" fill="white"/>
+                                </clipPath>
+                            </defs>
+                        </svg>
+                    </a>
+                    <a href="#" class="hover:text-white">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M3.51562 15.7148V5.20312H0.246094V15.7148H3.51562ZM1.86328 3.79687C2.91797 3.79687 3.76172 2.91796 3.76172 1.86328C3.76172 0.843754 2.91797 0 1.86328 0C0.84375 0 0 0.843754 0 1.86328C0 2.91796 0.84375 3.79687 1.86328 3.79687ZM15.7148 15.7148H15.75V9.94924C15.75 7.13672 15.1172 4.95703 11.8125 4.95703C10.2305 4.95703 9.17578 5.83593 8.71875 6.64453H8.68359V5.20312H5.55469V15.7148H8.82422V10.5117C8.82422 9.14062 9.07031 7.83984 10.7578 7.83984C12.4453 7.83984 12.4805 9.38672 12.4805 10.6171V15.7148H15.7148Z" fill="white"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="hover:text-white">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="17" height="18" viewBox="0 0 17 18" fill="none">
+                            <g clip-path="url(#clip0_618_338)">
+                                <path d="M8.5 4.60742C6.125 4.60742 4.23242 6.53711 4.23242 8.875C4.23242 11.25 6.125 13.1426 8.5 13.1426C10.8379 13.1426 12.7676 11.25 12.7676 8.875C12.7676 6.53711 10.8379 4.60742 8.5 4.60742ZM8.5 11.6582C6.97852 11.6582 5.7168 10.4336 5.7168 8.875C5.7168 7.35352 6.94141 6.12891 8.5 6.12891C10.0215 6.12891 11.2461 7.35352 11.2461 8.875C11.2461 10.4336 10.0215 11.6582 8.5 11.6582ZM13.918 4.45898C13.918 3.90234 13.4727 3.45703 12.916 3.45703C12.3594 3.45703 11.9141 3.90234 11.9141 4.45898C11.9141 5.01562 12.3594 5.46094 12.916 5.46094C13.4727 5.46094 13.918 5.01562 13.918 4.45898ZM16.7383 5.46094C16.6641 4.125 16.3672 2.9375 15.4023 1.97266C14.4375 1.00781 13.25 0.710938 11.9141 0.636719C10.541 0.5625 6.42188 0.5625 5.04883 0.636719C3.71289 0.710938 2.5625 1.00781 1.56055 1.97266C0.595703 2.9375 0.298828 4.125 0.224609 5.46094C0.150391 6.83398 0.150391 10.9531 0.224609 12.3262C0.298828 13.6621 0.595703 14.8125 1.56055 15.8145C2.5625 16.7793 3.71289 17.0762 5.04883 17.1504C6.42188 17.2246 10.541 17.2246 11.9141 17.1504C13.25 17.0762 14.4375 16.7793 15.4023 15.8145C16.3672 14.8125 16.6641 13.6621 16.7383 12.3262C16.8125 10.9531 16.8125 6.83398 16.7383 5.46094ZM14.957 13.7734C14.6973 14.5156 14.1035 15.0723 13.3984 15.3691C12.2852 15.8145 9.6875 15.7031 8.5 15.7031C7.27539 15.7031 4.67773 15.8145 3.60156 15.3691C2.85938 15.0723 2.30273 14.5156 2.00586 13.7734C1.56055 12.6973 1.67188 10.0996 1.67188 8.875C1.67188 7.6875 1.56055 5.08984 2.00586 3.97656C2.30273 3.27148 2.85938 2.71484 3.60156 2.41797C4.67773 1.97266 7.27539 2.08398 8.5 2.08398C9.6875 2.08398 12.2852 1.97266 13.3984 2.41797C14.1035 2.67773 14.6602 3.27148 14.957 3.97656C15.4023 5.08984 15.291 7.6875 15.291 8.875C15.291 10.0996 15.4023 12.6973 14.957 13.7734Z" fill="white"/>
+                            </g>
+                            <defs>
+                                <clipPath id="clip0_618_338">
+                                    <rect width="17" height="18" fill="white"/>
+                                </clipPath>
+                            </defs>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="bg-[#283343] flex py-10 px-14 rounded-4xl gap-30">
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Explore</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-white">Web App</a></li>
+                        <li><a href="#" class="hover:text-white">Mobile App</a></li>
+                        <li><a href="#" class="hover:text-white">Blog</a></li>
+                        <li><a href="#" class="hover:text-white">Contact</a></li>
+                        <li><a href="#" class="hover:text-white">Demo</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Utility</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-white">Licenses</a></li>
+                        <li><a href="#" class="hover:text-white">Style Guide</a></li>
+                        <li><a href="#" class="hover:text-white">Changelog</a></li>
+                        <li><a href="#" class="hover:text-white">Protected</a></li>
+                        <li><a href="#" class="hover:text-white">Not Found</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Category</h3>
+                    <ul class="space-y-2 mb-6">
+                        <li><a href="#" class="hover:text-white">Lifestyle</a></li>
+                        <li><a href="#" class="hover:text-white">Productivity</a></li>
+                        <li><a href="#" class="hover:text-white">Social Media</a></li>
+                        <li><a href="#" class="hover:text-white">Creative</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="relative rounded-2xl overflow-hidden">
+                <img src="./img/footer-video.png" alt="Video preview" class="w-full h-[275px] object-cover">
+                <button class="absolute top-25 left-25 inset-0 flex items-center justify-center text-white rounded-full bg-[#1B2534] h-[80px] w-[80px] hover:bg-black/80 transition">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="27" viewBox="0 0 18 27" fill="none">
+                        <g clip-path="url(#clip0_618_377)">
+                            <path d="M3.25008 26.3995L16.631 14.9331C16.8466 14.7483 17.0196 14.519 17.1383 14.2611C17.2569 14.0031 17.3183 13.7225 17.3183 13.4385C17.3183 13.1546 17.2569 12.874 17.1383 12.616C17.0196 12.358 16.8466 12.1287 16.631 11.9439L3.25008 0.477586C1.97285 -0.616711 0 0.290555 0 1.9722V24.9081C0 26.5898 1.97285 27.497 3.25008 26.3995Z" fill="white"/>
+                        </g>
+                        <defs>
+                            <clipPath id="clip0_618_377">
+                                <rect width="18" height="27" fill="white"/>
+                            </clipPath>
+                        </defs>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <div class="border-t flex justify-between border-gray-700 mt-12 pt-6 text-sm text-center">
+            <p class="text-[#ABABAB] text-[18px]">
+                © Spaatz 2025. Designed by <span class="text-[#29A0F5]">Victorflow</span> • Powered by <span class="text-[#29A0F5]">Webflow</span>
+            </p>
+            <p class="text-[#ABABAB] text-[18px]">
+                Entertainment  / Lifestyle / Productivity / Social Media
+            </p>
+        </div>
+    </footer>
+
+
+
+</div>
+
+<script>
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const spans = menuBtn.querySelectorAll('span');
+
+    menuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+        spans[0].classList.toggle('rotate-45');
+        spans[0].classList.toggle('translate-y-1.5');
+        spans[1].classList.toggle('opacity-0');
+        spans[2].classList.toggle('-rotate-45');
+        spans[2].classList.toggle('-translate-y-1.5');
+    });
+</script>
+</body>
+</html>
